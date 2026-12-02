@@ -1,0 +1,1467 @@
+{
+  "version": 2,
+  "name": "Employee Management System (EMS)",
+  "organization": "Ziauddin University",
+  "manager": "Zainab Ali",
+  "status": "Draft",
+  "issueDate": "2026-11-15",
+  "start": "2026-11-01",
+  "statusDate": "",
+  "budget": 1000000,
+  "currency": "Rs.",
+  "currencyCode": "",
+  "hoursPerDay": 8,
+  "workDays": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "holidays": [],
+  "customFields": [],
+  "baseline": null,
+  "nextUid": 52,
+  "tasks": [
+    {
+      "uid": 1,
+      "name": "Employee Management System (EMS)",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 2,
+      "name": "Requirement Analysis",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 3,
+      "name": "Identify Stakeholders\t",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [],
+      "assignments": [
+        {
+          "res": 38,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-02",
+      "actualFinish": "2026-11-02",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 4,
+      "name": "Gather Functional Requirements",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 3,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 39,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-03",
+      "actualFinish": "2026-11-04",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 5,
+      "name": "Gather Non-Functional Requirements",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 3,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 40,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-03",
+      "actualFinish": "2026-11-03",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 7,
+      "name": "Prepare SRS Document",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 4,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 5,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 39,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-05",
+      "actualFinish": "2026-11-06",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 33,
+      "name": "M1 Requirements Approved",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 7,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 8,
+      "name": "System Design",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 10,
+      "name": "Use Case Diagram",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 33,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 40,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-09",
+      "actualFinish": "2026-11-10",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 11,
+      "name": "Class Diagram",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 100,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 10,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 40,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-11",
+      "actualFinish": "2026-11-12",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 12,
+      "name": "Database Design",
+      "level": 3,
+      "duration": 3,
+      "milestone": false,
+      "percent": 75,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 11,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 41,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-13",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 13,
+      "name": "UI Design",
+      "level": 3,
+      "duration": 3,
+      "milestone": false,
+      "percent": 50,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 11,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 42,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "2026-11-13",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 34,
+      "name": "M2 Design Completed",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 12,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 13,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 15,
+      "name": "System Development",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 16,
+      "name": "Authentication and Role Module",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 34,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 43,
+          "units": 100
+        },
+        {
+          "res": 50,
+          "units": 1
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 17,
+      "name": "Employee Profile Module",
+      "level": 3,
+      "duration": 4,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 16,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 43,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 18,
+      "name": "Attendance Module",
+      "level": 3,
+      "duration": 3,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 17,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 43,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 19,
+      "name": "Leave Management Module",
+      "level": 3,
+      "duration": 3,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 17,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 44,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 20,
+      "name": "Payroll Module",
+      "level": 3,
+      "duration": 4,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 18,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 19,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 44,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 21,
+      "name": "Report Generation Module",
+      "level": 3,
+      "duration": 3,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 20,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 44,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 35,
+      "name": "M3 Development Completed",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 21,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 22,
+      "name": "System Testing",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 23,
+      "name": "Unit Testing",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 35,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 45,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 24,
+      "name": "Integration Testing",
+      "level": 3,
+      "duration": 3,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 23,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 45,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 25,
+      "name": "Perform System Testing",
+      "level": 3,
+      "duration": 3,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 24,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 45,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 26,
+      "name": "User Acceptance Testing",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 25,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 45,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 27,
+      "name": "Bug Fixing",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 26,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 43,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 36,
+      "name": "M4 Testing Completed",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 27,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 28,
+      "name": "Deployment",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 29,
+      "name": "Prepare Deployment Environment",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 25,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 46,
+          "units": 100
+        },
+        {
+          "res": 49,
+          "units": 1
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 30,
+      "name": "Deploy Application",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 36,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 29,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 46,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 31,
+      "name": "User Training",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 30,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 47,
+          "units": 100
+        },
+        {
+          "res": 51,
+          "units": 1
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 32,
+      "name": "Final Documentation",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 30,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 48,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 37,
+      "name": "M5 System Deployed",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 31,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 32,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    }
+  ],
+  "resources": [
+    {
+      "uid": 38,
+      "name": "Project Manager",
+      "initials": "PM",
+      "role": "Project Manager",
+      "type": "Manager",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 2500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": null
+    },
+    {
+      "uid": 39,
+      "name": "Business Analyst",
+      "initials": "BA",
+      "role": "Requirements",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 40,
+      "name": "System Analyst",
+      "initials": "SA",
+      "role": "Analysis and Design\t",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1800,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 41,
+      "name": "Database Designer\t",
+      "initials": "DD",
+      "role": "Database\t",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1600,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 40
+    },
+    {
+      "uid": 42,
+      "name": "UI Designer",
+      "initials": "UD",
+      "role": "UI/UX",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1400,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 40
+    },
+    {
+      "uid": 43,
+      "name": "Developer 1\t",
+      "initials": "D1",
+      "role": "Lead Developer\t",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 2000,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 44,
+      "name": "Developer 2",
+      "initials": "D2",
+      "role": "Developer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 43
+    },
+    {
+      "uid": 45,
+      "name": "QA Tester",
+      "initials": "QT",
+      "role": "Testing",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1200,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 46,
+      "name": "DevOps Engineer\t",
+      "initials": "DE",
+      "role": "Deployment",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1600,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 47,
+      "name": "Trainer",
+      "initials": "TR",
+      "role": "Training",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1000,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 48,
+      "name": "Technical Writer",
+      "initials": "TW",
+      "role": "Documentation",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 1000,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 49,
+      "name": "Test Server",
+      "initials": "TS",
+      "role": "",
+      "type": "Full-time",
+      "kind": "Material",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 50000,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 50,
+      "name": "Software Licences and Tools",
+      "initials": "SLA",
+      "role": "",
+      "type": "Full-time",
+      "kind": "Material",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 30000,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    },
+    {
+      "uid": 51,
+      "name": "Training Room and Materials",
+      "initials": "TRA",
+      "role": "",
+      "type": "Full-time",
+      "kind": "Material",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 10000,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 38
+    }
+  ]
+}
